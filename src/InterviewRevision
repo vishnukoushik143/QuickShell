@@ -1,0 +1,40 @@
+REPL (getline library)
+
+ifdef else endif and other preprocessor macros
+
+Functions:
+    chdir()
+    getcwd()
+    getenv()
+    exit()
+    strdup()
+    dup()
+    dup2()
+    open()
+    close()
+    pipe()
+    wait()
+    fork()
+    getpid()
+    free()
+    calloc()
+    malloc()
+    readline()
+
+
+Libraries:
+    filesystem
+    unistd.h
+    stdlib.h
+    unistd.h
+    cstdlib
+    sstream
+    string.h
+    sys/types.h
+    sys/wait.h
+    fcntl.h
+
+Errors:
+    munmap_chunk(): invalid pointer
+    free(): invalid pointer
+    
